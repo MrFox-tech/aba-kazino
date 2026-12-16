@@ -279,7 +279,7 @@ h2{font-size:24px;margin:0 0 16px}
 .calc-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee}
 .calc-head h2{margin:0}
 .close{border:none;background:#f2f2f2;border-radius:50%;width:36px;height:36px;font:24px/1 Arial}
-.calc-body{overflow-y:auto;overscroll-behavior:contain;padding:22px 24px}
+.calc-body{overflow-y:auto;scrollbar-gutter:stable;overscroll-behavior:contain;padding:22px 24px}
 .selected-kit{display:flex;align-items:center;gap:14px}
 .selected-kit img{width:72px;height:72px;object-fit:cover;border-radius:8px}
 .selected-kit b{display:block;font-size:19px}
@@ -290,7 +290,7 @@ h2{font-size:24px;margin:0 0 16px}
 .lines{display:grid;gap:8px;background:#f3f3f3;border-radius:8px;padding:15px;font-size:14px}
 .lines div{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
 .lines b{white-space:nowrap}
-.extras{margin-top:24px}
+.extras{margin-bottom:24px}
 .extras summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;list-style:none;padding-bottom:12px}
 .extras summary::-webkit-details-marker{display:none}
 .extras summary span{font-size:13px;font-weight:700;color:#bd2020}
@@ -322,7 +322,7 @@ h2{font-size:24px;margin:0 0 16px}
  .guest-field{justify-content:space-between;width:100%}.guest-presets{width:100%;gap:8px}
  .guest-presets button{flex:1;border-radius:8px}
  .lines{padding:12px;font-size:13px}.lines div{gap:7px}
- .extras{margin-top:18px}
+ .extras{margin-bottom:18px}
 }
 </style>
 <div class="gal choices" data-gal></div>
@@ -351,12 +351,12 @@ h2{font-size:24px;margin:0 0 16px}
   </div>
 
     <p class="per-guest"></p>
-    <div class="lines" data-lines aria-live="polite"></div>
     <details class="extras" open>
       <summary><b>Дополнительно</b><span>Свернуть</span></summary>
       <div class="opts" data-opts></div>
       <div class="warn">Стулья оплачиваются отдельно. Добавьте комплект, если гости будут играть сидя.</div>
     </details>
+    <div class="lines" data-lines aria-live="polite"></div>
     <p data-demo>Предпросмотр корзины. Заказ не отправляется.</p>
   </div>
   <div class="calc-foot">
@@ -397,6 +397,7 @@ h2{font-size:24px;margin:0 0 16px}
 
 </section>
 <style>
+html{scrollbar-gutter:stable}
 .wine-page #wine-config{position:sticky;top:88px}
 .wine-page h2{margin-top:0}
 .wine-page .product-mini-card{padding:14px 20px;display:block}
@@ -1378,7 +1379,15 @@ root.addEventListener('click',e=>{
   if ((t = e.target.closest('[data-slide]'))) { showPhoto(slide + Number(t.dataset.slide)); return; }
   if ((t = e.target.closest('[data-pre]'))) { guests = +t.dataset.pre; render(); return; }
   if ((t = e.target.closest('[data-g]'))) { guests = Math.min(999999,Math.max(1, (guests ?? F[cur].g) + (+t.dataset.g))); render(); return; }
-  if ((t = e.target.closest('[data-o]'))) { var k = t.dataset.o; if (opts[k]) delete opts[k]; else opts[k] = 1; paintOpts(); $('[data-o="' + k + '"]').focus({ preventScroll: true }); render(); return; }
+  if ((t = e.target.closest('[data-o]'))) {
+    const k = t.dataset.o;
+    if (opts[k]) delete opts[k]; else opts[k] = 1;
+    t.classList.toggle('on', Boolean(opts[k]));
+    t.setAttribute('aria-pressed', String(Boolean(opts[k])));
+    t.querySelector('em').textContent = opts[k] ? '✓' : '+';
+    render();
+    return;
+  }
 
 });
 quantity.addEventListener('input', function() {
