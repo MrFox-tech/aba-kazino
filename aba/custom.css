@@ -1,0 +1,646 @@
+.tag-cat-link {
+    padding: 10px 10px 10px 10px;
+}
+
+@media (max-width: 768px) {
+    .tag-cat-link {
+        padding: 8px 8px 8px 8px;
+    }
+}
+
+.media-left-description-right-section h6 {
+    font-weight: 700;
+    font-size: 1em;
+    margin-bottom: 1rem;
+    margin-top: 0;
+}
+
+.no_hover:hover {
+    color: #000 !important;
+    cursor: default !important;
+}
+
+.header_noprice {
+    color: #fe3333 !important;
+    cursor: default !important;
+    font-size: 14px !important;
+}
+
+.header_noprice.no_hover:hover {
+    color: #fe3333 !important;
+}
+
+.right-appearing-sidebar-block .product-list-wrapper .product-list-item .left-text {
+    font-size: .83em;
+    line-height: 1.25;
+    margin-left: 0;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+}
+
+.product-list-item-header {
+    cursor: default !important;
+}
+
+.product-list-item-header .title-wrapper {
+    cursor: default !important;
+}
+
+.product-list-item-empty {
+    cursor: default !important;
+    border-bottom: 0 !important;
+}
+/*
+.bg-image {
+
+    height: 100%;
+    inset: 0;
+    -o-object-fit: cover;
+    object-fit: cover;
+    position: absolute;
+    width: 100%;
+    z-index: 1;
+
+}
+*/
+
+.cart-item .subtitle {
+    font-weight: 500;
+    font-size: 14px;
+    color: #969696;
+    display: block;
+}
+
+.cart-common-info-wrapper_comment {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: rgba(0, 0, 0, .5);
+}
+
+.cart-common-info-wrapper_comment span {
+    color: red;
+}
+
+.banket-food-non-active{
+    display: none !important;
+}
+
+html {
+    scroll-behavior: unset !important;
+}
+
+.tag-cat-link-ajax.active, .tag-cat-link-cat-ajax.active {
+    background: #1A1A1A99;
+    cursor: default;
+}
+
+.tag-cat-link-ajax.active .text, .tag-cat-link-cat-ajax.active .text {
+    color: #ff0000 !important;
+}
+
+.types_galleries .swiper-pagination-wrapper, .tents_galleries .swiper-pagination-wrapper, .about_gallery .swiper-pagination-wrapper {
+    bottom: unset !important;
+    margin-left: -20px;
+}
+
+.tag-cat-link .text {
+    position: unset !important;
+}
+
+.footer_phone_hide {
+    display: none;
+}
+
+
+.test-class {
+    position: relative;
+}
+
+.test-class {
+    position: relative;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.test-class img {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+}
+
+.test-active img {
+    visibility: hidden;
+}
+
+.test-active .play-btn {
+    display: none !important;
+}
+
+
+.test-class .play-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 3;
+    transform: translate(-50%, -50%);
+    width: 56px;
+    height: 56px;
+    transition: all .4s;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, .8);
+}
+
+.test-class:hover .play-btn {
+    background-color: #fe3333;
+    height: 64px;
+    width: 64px;
+}
+
+
+.scroll-down-arrow {
+    background-image: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz48IURPQ1RZUEUgc3ZnIFBVQkxJQyAiLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4iICJodHRwOi8vd3d3LnczLm9yZy9HcmFwaGljcy9TVkcvMS4xL0RURC9zdmcxMS5kdGQiPjxzdmcgdmVyc2lvbj0iMS4xIiBpZD0iQ2hldnJvbl90aGluX2Rvd24iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IiB2aWV3Qm94PSIwIDAgMjAgMjAiIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcgMCAwIDIwIDIwIiBmaWxsPSJ3aGl0ZSIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+PHBhdGggZD0iTTE3LjQxOCw2LjEwOWMwLjI3Mi0wLjI2OCwwLjcwOS0wLjI2OCwwLjk3OSwwYzAuMjcsMC4yNjgsMC4yNzEsMC43MDEsMCwwLjk2OWwtNy45MDgsNy44M2MtMC4yNywwLjI2OC0wLjcwNywwLjI2OC0wLjk3OSwwbC03LjkwOC03LjgzYy0wLjI3LTAuMjY4LTAuMjctMC43MDEsMC0wLjk2OWMwLjI3MS0wLjI2OCwwLjcwOS0wLjI2OCwwLjk3OSwwTDEwLDEzLjI1TDE3LjQxOCw2LjEwOXoiLz48L3N2Zz4=);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.scroll-down-link {
+    position: absolute;
+    z-index: 10;
+    height: 60px;
+    width: 80px;
+    margin: 0px 0 0 -40px;
+    line-height: 60px;
+    left: 50%;
+    bottom: 10px;
+    color: #FFF;
+    text-align: center;
+    font-size: 70px;
+    text-decoration: none;
+    text-shadow: 0px 0px 3px rgba(0, 0, 0, 0.4);
+    -webkit-animation: fade_move_down 2s ease-in-out infinite;
+    -moz-animation: fade_move_down 2s ease-in-out infinite;
+    animation: fade_move_down 2s ease-in-out infinite;
+}
+
+/*animated scroll arrow animation*/
+@-webkit-keyframes fade_move_down {
+    0% {
+        -webkit-transform: translate(0, -20px);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        -webkit-transform: translate(0, 20px);
+        opacity: 0;
+    }
+}
+
+@-moz-keyframes fade_move_down {
+    0% {
+        -moz-transform: translate(0, -20px);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        -moz-transform: translate(0, 20px);
+        opacity: 0;
+    }
+}
+
+@keyframes fade_move_down {
+    0% {
+        transform: translate(0, -20px);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        transform: translate(0, 20px);
+        opacity: 0;
+    }
+}
+
+
+@media only screen and (max-width: 1500px) {
+    header .main-menu li a svg, header .main-menu li span svg, header .tablet-menu li a svg, header .tablet-menu li span svg {
+        top: -1px;
+    }
+}
+
+@media only screen and (max-width: 639px) {
+    #cases_button_all, .scroll-down-arrow {
+        display: none;
+    }
+
+    .uniform-slide {
+        min-width: 335px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .jq-selectbox.jqselect.order_type {
+        display: none;
+    }
+
+    .right-appearing-sidebar-block.show .content {
+        right: 0px;
+    }
+
+    .filter-block-wrapper {
+        width: 100%;
+    }
+
+    .category-3level-page .first-screen .top .content-wrapper h1 {
+        margin-bottom: 24px;
+        margin-top: 80px;
+    }
+
+    .category-3level-page .first-screen .top .content-wrapper {
+
+        margin-top: 80px;
+    }
+
+    .tents-rent-section .tents-rent-information-wrapper .tents-rent-information-card .icon img {
+        transform: scale(.8);
+    }
+}
+
+@media (max-width: 576px) {
+    .tents-rent-section .tents-rent-information-wrapper .tents-rent-information-card .icon img {
+        transform: scale(.7);
+    }
+
+    .about-company-page .first-screen .team-image {
+        bottom: 0;
+        left: 0%;
+        position: absolute;
+        width: 100%;
+    }
+}
+
+
+
+.logo-ng {
+    margin-bottom: 4px;
+}
+
+@media (max-width: 1500px) {
+    header .main-menu li.catalogue-menu-btn svg, header .tablet-menu li.catalogue-menu-btn svg {
+
+        top: 0px;
+
+    }
+
+}
+
+@media (max-width: 576px) {
+    .about-company-page .company-values-section .big-words-wrapper-wrapper .big-word-block .text-wrapper {
+        max-width: 200px;
+    }
+}
+
+.first-screen .bg-image {
+	    height: 100%;
+    inset: 0;
+    -o-object-fit: cover;
+    object-fit: cover;
+    position: absolute;
+    width: 100%;
+    z-index: 1;
+}
+
+
+.aba-cat img {
+	position: absolute; 
+	right: 180px; 
+	z-index: 10; 
+	max-width: 230px;
+}
+
+@media (max-width: 768px) {
+  .aba-cat img {
+    right: 10px;
+    bottom: 100px;
+
+  }
+}
+
+.section404 {
+    background-color: #000;
+    color: #fff;
+    padding-bottom: 70px;
+    padding-top: 140px
+}
+
+.section404 .container {
+    display: flex;
+    justify-content: center
+}
+
+.section404 .content-wrapper {
+    align-items: flex-start;
+    display: flex;
+    max-width: 780px;
+    position: relative;
+    width: 100%
+}
+
+.section404 .bg-image {
+    left: 50px;
+    position: absolute;
+    top: -20px;
+    z-index: 0
+}
+
+.section404 .front-image {
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1
+}
+
+.section404 .text-wrapper404 {
+    display: flex;
+    flex-direction: column;
+    margin-left: 55px;
+    position: relative;
+    z-index: 1
+}
+
+.section404 .text-wrapper404 .title404 {
+    font-size: 6.94em;
+    -webkit-text-stroke: 3px #fff;
+    text-stroke: 3px #fff;
+    color: #fe3333;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px
+}
+
+.section404 .text-wrapper404 .text404 {
+    font-size: 1.94em;
+    font-weight: 700;
+    line-height: 1.25
+}
+
+.section404 .text-wrapper404 .button {
+    margin-left: auto;
+    margin-top: 20px
+}
+
+@media (max-width:992px) {
+    .section404 {
+        padding-bottom: 50px;
+        padding-top: 120px
+    }
+    .section404 .front-image {
+        width: 200px
+    }
+    .section404 .bg-image {
+        width: 320px
+    }
+    .section404 .text-wrapper404 .text404 {
+        font-size: 1.7em
+    }
+}
+
+
+
+.main-page .first-screen .content-wrapper .award-label {
+    max-width: 300px;
+    position: absolute;
+    right: 32px;
+    z-index: 10
+}
+
+@media (max-width:992px) {
+.main-page .first-screen .content-wrapper .award-label {
+        right: 20px;
+        margin-top: 30px;
+        width: 250px
+    }
+}
+
+@media (max-width:768px) {
+    .section404 {
+        padding-top: 100px
+    }
+    .section404 .front-image {
+        width: 140px
+    }
+    .section404 .bg-image {
+        left: 40px;
+        width: 180px
+    }
+    .section404 .text-wrapper404 {
+        margin-left: 40px
+    }
+    .section404 .text-wrapper404 .title404 {
+        font-size: 3.5em;
+        -webkit-text-stroke: 2px #fff;
+        text-stroke: 2px #fff
+    }
+    .section404 .text-wrapper404 .text404 {
+        font-size: 1.3em
+    }
+	
+	.main-page .first-screen .content-wrapper .award-label {
+        right: 20px;
+        margin-top: 70px;
+        width: 225px
+    }
+}
+
+@media (max-width:576px) {
+
+    .section404 .text-wrapper404 {
+        margin-left: 20px
+    }
+    .section404 .text-wrapper404 .title404 {
+        font-size: 2.5em
+    }
+    .section404 .text-wrapper404 .text404 {
+        font-size: 1.1em
+    }
+}
+
+.we-create-fiesta .media-block-text-wrapper{background-image:url(boy2.png) !important}
+
+.now25-text::before {
+	    margin-right: 8px;
+    content: '';
+    position: absolute;
+    display: inline-block;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background-color: #00C93C;
+    left: 0;
+    top: 44%;
+    transform: translateY(-50%);
+}
+@media (max-width:1350px) {
+.now25-text {
+	display:none;
+}
+}
+.now25-text{
+      color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: .8px;
+    line-height: 1;
+    position: relative;
+    padding-left: 15px;
+}
+
+.has-submenu a[href="/sale"] {
+  position: relative;
+}
+
+.has-submenu a[href="/sale"]::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 2px; /* тоньше */
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #FF0000,
+    #FF0000,
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: slide 4s ease-in-out infinite;
+}
+
+@keyframes slide {
+  0% {
+    background-position: -200% 0;
+    opacity: 1;
+  }
+  40% {
+    background-position: 200% 0;
+    opacity: 1;
+  }
+  50% {
+    background-position: 200% 0;
+    opacity: 0;
+  }
+  100% {
+    background-position: -200% 0;
+    opacity: 0;
+  }
+}
+/* Миниатюры галереи до запуска Swiper: столбиком, как после него, иначе первое фото тянется на всю колонку */
+.vertical-slider .thumbs .swiper:not(.swiper-initialized) .swiper-wrapper {
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vertical-slider .thumbs .swiper:not(.swiper-initialized) .swiper-slide {
+  height: calc((100% - 60px) / 6);
+}
+
+.vertical-slider .thumbs .swiper:not(.swiper-initialized) ~ .slider-prev,
+.vertical-slider .thumbs .swiper:not(.swiper-initialized) ~ .slider-next {
+  visibility: hidden;
+}
+
+/* Фото плитки: width/height в разметке нужны для sizes=auto (includes/img_variants.php), высота — по пропорции фото.
+   Высота — целым числом пикселей, как у копии (round(высота × ширина / ширина исходника) в abaMakeVariant): дробную
+   (408×264,65) браузер добирал ужатием копии на долю пикселя — мылило (10.11). --k ставит img_variants.php;
+   браузер без round() или cqw берёт height:auto */
+.card-with-onhover-slider .swiper-slide {
+  container-type: inline-size;
+}
+.card-with-onhover-slider .swiper-slide img {
+  height: auto;
+  height: round(nearest, 100cqw * var(--k, 0.648649), 1px);
+}
+
+
+/* Слайдер «Команда» на главной (08.12.2026): с 7 людьми ряд кружков 672 px не влезал — на последнем слайде Swiper
+   сдвигает блок вправо, и активный кружок уходил за край экрана. 09.12: на ПК все кружки в одну линию в те же 480 px —
+   размер делится поровну (7 человек → 60 px), не больше прежних 80 px */
+@media (min-width: 1025px) {
+  .team-section .custom-pagination {
+    width: 480px;
+    max-width: none;
+    gap: 10px;
+  }
+  .team-slider .team-slide .description-wrapper .custom-pagination .pagination-item {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 80px;
+    width: auto;
+    height: auto;
+    aspect-ratio: 1;
+    margin-right: 0;
+  }
+}
+
+
+/* 09.12.2026: «О нас» — подзаголовок под H1 (поле «Подзаголовок» страницы, {{PageSubHeader}} в шаблоне 26) */
+.about-subheader {
+  max-width: 900px;
+  /* H1 над ним с отступом 64 px (на телефоне 32): подтягиваем к H1 и возвращаем этот отступ снизу блока */
+  margin: -40px auto 64px;
+  font-size: 1.44em;
+  line-height: 1.3;
+  opacity: .85;
+}
+.about-subheader:empty { display: none; }
+@media (max-width: 768px) { .about-subheader { font-size: 1.1em; margin: -16px auto 32px; } }
+
+/* 09.12.2026: главная, блок «Управление» — ссылка «Команда» справа от заголовка, белая на тёмном фоне */
+.team-section .title-with-page-link-wrapper .page-link-with-arrow { color: #fff; }
+.team-section .title-with-page-link-wrapper .page-link-with-arrow svg { stroke: #fff; }
+.team-section .title-with-page-link-wrapper .page-link-with-arrow:hover svg { stroke: #fe3333; }
+
+
+/* 09.12.2026: «О нас», цитата (настройка my_AboutPageDescription): первая фраза — крупно, пояснение — абзацем
+   <span class="about-quote-more"> внутри текста настройки. Селектор длинный: перебивает правило сайта для телефонов */
+.about-company-page .welcome-phrase-section .wrapper .big-blockquote span.about-quote-more {
+  display: block;
+  font-size: 20px;
+  line-height: 1.5;
+  padding-top: 0;
+  margin-top: 24px;
+  opacity: .85;
+}
+@media (max-width: 992px) { .about-company-page .welcome-phrase-section .wrapper .big-blockquote span.about-quote-more { font-size: 15px; margin-top: 14px; } }
+
+
+/* 09.12.2026: «О нас» — блоки сразу в итоговой высоте, без прыжков при загрузке */
+
+/* Горизонтальная галерея «Наша команда. LIVE»: до запуска Swiper слайды стояли по одному во всю ширину (блок 2370 px
+   вместо 749) — задаём ширину слайда и отступ как в настройках слайдера (js/common.js, horizontal_gallery_slider) */
+.about-company-page .horizontal-gallery-slider:not(.swiper-initialized) .swiper-slide { width: calc((100% - 16px * .5) / 1.5); margin-right: 16px; }
+@media (min-width: 576px) { .about-company-page .horizontal-gallery-slider:not(.swiper-initialized) .swiper-slide { width: calc((100% - 16px * 1.3) / 2.3); margin-right: 16px; } }
+@media (min-width: 992px) { .about-company-page .horizontal-gallery-slider:not(.swiper-initialized) .swiper-slide { width: calc((100% - 32px * 2.3) / 3.3); margin-right: 32px; } }
+@media (min-width: 1330px) { .about-company-page .horizontal-gallery-slider:not(.swiper-initialized) .swiper-slide { width: calc((100% - 48px * 3.3) / 4.3); margin-right: 48px; } }
+
+/* Дипломы (four-items-slider): то же, настройки слайдера в js/common.js */
+.four-items-slider > .swiper:not(.swiper-initialized) .swiper-slide { width: 100%; margin-right: 8px; }
+@media (min-width: 576px) { .four-items-slider > .swiper:not(.swiper-initialized) .swiper-slide { width: calc((100% - 32px) / 2); margin-right: 32px; } }
+@media (min-width: 992px) { .four-items-slider > .swiper:not(.swiper-initialized) .swiper-slide { width: calc((100% - 32px * 1.2) / 2.2); margin-right: 32px; } }
+@media (min-width: 993px) { .four-items-slider > .swiper:not(.swiper-initialized) .swiper-slide { width: calc((100% - 32px * 2) / 3); margin-right: 32px; } }
+@media (min-width: 1400px) { .four-items-slider > .swiper:not(.swiper-initialized) .swiper-slide { width: calc((100% - 48px * 3) / 4); margin-right: 48px; } }
+
+/* Видео у цитаты (1080×1920): до загрузки браузер считал его 300×150 — обёртка была уже (300 px вместо 408) и ниже.
+   Ширина — сразу предельная (max-width по экранам задан в стилях сайта), пропорция видео — заранее */
+.about-company-page .welcome-phrase-section .wrapper .video-wrapper-with-own-poster { width: 100%; }
+.about-company-page .welcome-phrase-section .video-wrapper-with-own-poster video { aspect-ratio: auto 1080 / 1920; }
